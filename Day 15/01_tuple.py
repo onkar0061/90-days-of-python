@@ -1,0 +1,5 @@
+languages = ("Python", "Java", "SQL", "Python", "C++", "Python")
+print(languages[0])
+print(len(languages))
+print(languages.count("Python"))
+print(languages.index("SQL"))
