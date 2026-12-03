@@ -1,20 +1,20 @@
-# 🏦 Banking System – Python OOP Project
+# 🏦 Python Banking System
 
-## 📌 Project Overview
+A menu-driven Banking System built using **Python and Object-Oriented Programming (OOP)** concepts.
 
-This is a simple Banking System developed using Python and Object-Oriented Programming (OOP) concepts.
-
-The project demonstrates how to manage bank accounts, perform deposits and withdrawals, check account balances, and calculate savings account interest.
+This project allows users to create Saving and Current accounts, deposit money, withdraw money, and check account balances through an interactive menu.
 
 ## ✨ Features
 
-- Create Saving and Current accounts
-- Deposit money into an account
-- Withdraw money from an account
+- Create Saving Account
+- Create Current Account
+- Deposit money
+- Withdraw money
 - Check account balance
+- View account details
 - Validate deposit and withdrawal amounts
-- Display account types
-- Calculate savings account interest
+- Handle invalid user inputs
+- Interactive menu-driven interface
 
 ## 🧠 Python Concepts Used
 
@@ -25,14 +25,17 @@ The project demonstrates how to manage bank accounts, perform deposits and withd
 - Abstraction
 - Abstract Methods
 - Polymorphism
-- Method Overriding
+- Exception Handling
 - Conditional Statements
-- Lists and Loops
+- Loops
+- Functions
 
 ## 🛠️ Technologies Used
 
 - Python 3
 - Visual Studio Code
+- Git
+- GitHub
 
 ## 📂 Project Structure
 
@@ -40,34 +43,59 @@ The project demonstrates how to manage bank accounts, perform deposits and withd
 Day-23-Banking-System/
 │
 ├── 01_final.py
+├── main.py
 └── README.md
 ```
 
 ## ▶️ How to Run
 
 1. Install Python 3.
-2. Open the project folder in VS Code.
-3. Open the terminal.
-4. Run the following command:
+2. Clone this repository:
 
 ```bash
-python 01_final.py
+git clone https://github.com/onkar0061/90-days-of-python.git
+```
+
+3. Open the project folder.
+4. Run the application:
+
+```bash
+python Day-23-Banking-System/main.py
 ```
 
 ## 💻 Sample Output
 
 ```text
-Account Type: Saving Account
-Account Balance: 5500
-Account Type: Current Account
-Account Balance: 10000
-interest Rate:275.0
+===== WELCOME TO PYTHON BANKING SYSTEM =====
+Enter account holder name: Onkar
+Enter initial balance: 10000
+
+Select Account Type:
+1. Saving Account
+2. Current Account
+
+Enter your choice: 1
+
+===== BANKING MENU =====
+1. Account Details
+2. Deposit Money
+3. Withdraw Money
+4. Check Balance
+5. Exit
 ```
 
-## 📚 Learning Outcome
+## 📚 Learning Outcomes
 
-Through this project, I practised implementing OOP principles in Python and understood how abstraction, encapsulation, inheritance, and polymorphism work together in a practical application.
+Through this project, I practised applying OOP principles to build a real-world-style application. I also improved my understanding of exception handling, input validation, and interactive menu-driven programs.
+
+## 👨‍💻 Author
+
+**Onkar Davare**
+
+Aspiring Python Developer
+
+- GitHub: [onkar0061](https://github.com/onkar0061)
 
 ---
 
-**Created as part of my 90 Days of Python Learning Journey.**
+*Created as part of my 90 Days of Python Learning Journey.*git status
