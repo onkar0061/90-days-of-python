@@ -64,6 +64,9 @@ python Day-23-Banking-System/main.py
 ```
 
 ## 💻 Sample Output
+## 📸 Project Screenshot
+
+![Banking System Account Details](screenshots/account-details.png)
 
 ```text
 ===== WELCOME TO PYTHON BANKING SYSTEM =====
