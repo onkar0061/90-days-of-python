@@ -2,15 +2,23 @@
 
 Welcome to my **90 Days of Python Learning Journey!**
 
-I am an aspiring Python Developer improving my programming skills through daily coding practice, problem-solving exercises, interview questions, and practical projects.
+I'm an aspiring Python Developer building my programming skills through daily coding practice, problem-solving, interview preparation, and practical projects.
 
-## 🎯 Goals
+## 👨‍💻 About Me
+
+- Aspiring Python Developer
+- Learning Python and SQL
+- Interested in software development and problem-solving
+- Building practical projects to improve my coding skills
+
+## 🎯 Learning Goals
 
 - Master Python fundamentals
+- Strengthen Object-Oriented Programming (OOP)
 - Improve problem-solving skills
-- Learn Object-Oriented Programming (OOP)
+- Learn SQL and database concepts
 - Understand file handling and exception handling
-- Build practical Python projects
+- Build real-world Python projects
 - Prepare for Python Developer opportunities
 
 ## 📚 Topics Covered
@@ -20,16 +28,35 @@ I am an aspiring Python Developer improving my programming skills through daily 
 - Conditional Statements
 - Loops
 - Lists, Tuples, Sets, and Dictionaries
-- Functions
-- Strings
+- Functions and Strings
 - Object-Oriented Programming
+- Encapsulation, Inheritance, Polymorphism, and Abstraction
 - File Handling
 - Exception Handling
-- Mini Projects
+- Searching and Sorting Algorithms
+- Problem Solving
+
+## 🌟 Featured Projects
+
+### 🏦 Banking System
+Menu-driven Python application demonstrating OOP concepts.
+
+[View Banking System](./Day-23-Banking-System/)
+
+### 🎓 Student Management System
+Python project for practising student record management.
+
+[View Student Management System](./Day-30-Student-Management-System/)
+
+### 📁 Student File Manager
+Python project demonstrating file handling.
+
+[View Student File Manager](./Day-31-File-Handling/)
 
 ## 🛠️ Tools & Technologies
 
 - Python
+- SQL
 - Visual Studio Code
 - Git
 - GitHub
@@ -38,10 +65,12 @@ I am an aspiring Python Developer improving my programming skills through daily 
 
 **Current Progress: Day 31 / 90**
 
-This repository will be updated as I continue my Python learning journey.
+This repository will be updated regularly as I continue my learning journey.
 
-## 👨‍💻 About Me
+## 🔗 Connect With Me
 
-I am an aspiring Python Developer passionate about programming, problem-solving, and continuous learning.
+- **GitHub:** [onkar0061](https://github.com/onkar0061)
 
-**GitHub:** [onkar0061](https://github.com/onkar0061)
+---
+
+⭐ Thank you for visiting my repository!
