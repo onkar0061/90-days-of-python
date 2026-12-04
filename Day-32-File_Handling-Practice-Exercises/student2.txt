@@ -1,0 +1,6 @@
+Name: Onkar 
+Course: Python 
+Day: 32 
+Goal: Python Developer
+Skills: Python, SQL 
+Status: Learning
