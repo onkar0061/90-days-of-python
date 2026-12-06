@@ -37,7 +37,7 @@ while True:
             print("\nYour Saved Notes:")
             for note in notes:
                 print(note.name)
-        else: 
+        else:
             print("No notes found!")
 
     elif choice == "3":
