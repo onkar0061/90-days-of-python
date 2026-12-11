@@ -16,5 +16,11 @@
         "age": 22,
         "roll_no": 202,
         "marks": 88.0
+    },
+    {
+        "name": "Rahul",
+        "age": 23,
+        "roll_no": 36,
+        "marks": 75.0
     }
 ]
