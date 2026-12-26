@@ -1,0 +1,35 @@
+import requests
+url = "https://jsonplaceholder.typicode.com/posts"
+
+response = requests.get(url, timeout=10)
+print("Status Code:",response.status_code)
+
+response.raise_for_status()
+posts = response.json()
+print("First Post: ")
+print(posts[0])
+
+params ={"userId":1}
+response = requests.get(url,params=params, timeout=10)
+response.raise_for_status()
+
+posts= response.json()
+
+print("\n Posts by USER ID 1: ")
+for post in posts:
+    print(post)
+
+post_data = {
+    "title": "Python Practice",
+    "body": "Learning HTTP requests and APIs",
+    "userId": 1
+}
+
+response = requests.post(url, json=post_data, timeout=10)
+
+print("\nPOST Status Code:", response.status_code)
+
+response.raise_for_status()
+
+print("Created Post:")
+print(response.json())

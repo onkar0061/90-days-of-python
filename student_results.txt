@@ -1,15 +1,3 @@
-Student: Onkar
-Average: 83.33
-Total: 250
-Result: Pass
-
-Student: Rahul
-Average: 43.33
-Total: 130
-Result: Pass
-
-Student: Amit
-Average: 80.00
-Total: 240
-Result: Pass
-
+Student Records: {'Onkar': [85, 90, 75], 'Rahul': [35, 45, 50], 'Amit': [75, 80, 85]}
+Passing Students: ['Onkar', 'Amit']
+Average Marks: 68.88888888888889
