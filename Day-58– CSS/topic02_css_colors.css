@@ -1,0 +1,15 @@
+.named{
+    color: blue;
+}
+
+.hex{
+    color: #008000;
+}
+
+.rgb{
+    color:rgb(255,0,0)
+}
+
+.rgba{
+    color: rgba(0, 0, 0, 0.5);
+}
