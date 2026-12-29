@@ -1,0 +1,9 @@
+body{
+    margin: 20px;
+}
+.box{
+    margin: 30px;
+    padding: 20px;
+    background-color: lightblue;
+    width: 300px;
+}
