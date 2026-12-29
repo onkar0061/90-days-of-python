@@ -1,0 +1,18 @@
+.heading{
+    font-family: Arial, sans-serif;
+}
+.family{
+    font-family: Georgia;
+
+}
+.size{
+    font-size: 24px;
+}
+
+.weight{
+    font-weight: bold;
+}
+
+.style{
+    font-style: italic;
+}
