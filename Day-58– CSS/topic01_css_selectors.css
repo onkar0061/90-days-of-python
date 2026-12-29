@@ -1,0 +1,23 @@
+p{
+    color: blue;
+}
+
+.heading{
+    color: green;
+}
+
+#title{
+    color: red;
+}
+
+#special{
+    color: purple;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+h1, h2{
+text-align: center;
+}
